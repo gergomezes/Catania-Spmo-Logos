@@ -1,0 +1,2 @@
+# Catania-Spmo-Logos
+OnlyLogos
